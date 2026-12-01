@@ -1,10 +1,6 @@
 import app from "./app.ts";
-import dotenv from "dotenv";
-
-dotenv.config();
-
-const Port = process.env.PORT;
+import { Port } from "./config.ts";
 
 app.listen(Port,()=>{
     console.log("A szerver fut!");
-})
+});

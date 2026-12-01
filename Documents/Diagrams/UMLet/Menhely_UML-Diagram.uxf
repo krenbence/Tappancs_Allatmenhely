@@ -1,4 +1,4 @@
-<diagram program="umletino" version="15.1"><zoom_level>13</zoom_level><help_text></help_text><element><id>UMLClass</id><coordinates><x>1508</x><y>1092</y><w>195</w><h>299</h></coordinates><panel_attributes>&lt;&lt;interafce&gt;&gt;
+<diagram program="umletino" version="15.1"><zoom_level>6</zoom_level><help_text></help_text><element><id>UMLClass</id><coordinates><x>714</x><y>726</y><w>90</w><h>138</h></coordinates><panel_attributes>&lt;&lt;interafce&gt;&gt;
 IAllat
 -
 + id : number
@@ -13,21 +13,21 @@ IAllat
 + kep : string
 + ivartalanitva : boolean
 + chip : number
-group=group-0</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>1300</x><y>1404</y><w>156</w><h>143</h></coordinates><panel_attributes>&lt;&lt;enumeration&gt;&gt;
+group=group-0</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>618</x><y>870</y><w>72</w><h>66</h></coordinates><panel_attributes>&lt;&lt;enumeration&gt;&gt;
 Efaj
 -
 Kutya
 Macska
 Nyul
 Tengerimalac
-group=group-0</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>1300</x><y>1144</y><w>156</w><h>117</h></coordinates><panel_attributes>&lt;&lt;enumeration&gt;&gt;
+group=group-0</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>618</x><y>750</y><w>72</w><h>54</h></coordinates><panel_attributes>&lt;&lt;enumeration&gt;&gt;
 Estatusz
 -
 Leadasban
 Orokbefogadhato
 Orokbefogadasban
-group=group-0</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>845</x><y>806</y><w>871</w><h>1417</h></coordinates><panel_attributes>AllatHandler
-group=group-0</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>858</x><y>1092</y><w>390</w><h>1118</h></coordinates><panel_attributes>Allat
+group=group-0</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>408</x><y>594</y><w>402</w><h>654</h></coordinates><panel_attributes>AllatHandler
+group=group-0</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>414</x><y>726</y><w>180</w><h>516</h></coordinates><panel_attributes>Allat
 -
 - _id : number
 - _nev : string
@@ -82,20 +82,20 @@ group=group-0</panel_attributes><additional_attributes></additional_attributes><
 + set chip( value : number) : number
 + get chip() : number
 
-group=group-0</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>1300</x><y>1274</y><w>156</w><h>117</h></coordinates><panel_attributes>&lt;&lt;enumeration&gt;&gt;
+group=group-0</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>618</x><y>810</y><w>72</w><h>54</h></coordinates><panel_attributes>&lt;&lt;enumeration&gt;&gt;
 Emeret
 -
 Kicsi
 Kozepes
 Nagy
-group=group-0</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>1443</x><y>1157</y><w>91</w><h>39</h></coordinates><panel_attributes>lt=&lt;-
-group=group-0</panel_attributes><additional_attributes>10;10;50;10</additional_attributes></element><element><id>Relation</id><coordinates><x>1443</x><y>1287</y><w>91</w><h>39</h></coordinates><panel_attributes>lt=&lt;-
-group=group-0</panel_attributes><additional_attributes>10;10;50;10</additional_attributes></element><element><id>Relation</id><coordinates><x>1443</x><y>1378</y><w>143</w><h>78</h></coordinates><panel_attributes>lt=&lt;-
-group=group-0</panel_attributes><additional_attributes>10;40;90;40;90;10</additional_attributes></element><element><id>Relation</id><coordinates><x>1235</x><y>1157</y><w>91</w><h>39</h></coordinates><panel_attributes>lt=&lt;-
-group=group-0</panel_attributes><additional_attributes>50;10;10;10</additional_attributes></element><element><id>Relation</id><coordinates><x>1235</x><y>1287</y><w>91</w><h>39</h></coordinates><panel_attributes>lt=&lt;-
-group=group-0</panel_attributes><additional_attributes>50;10;10;10</additional_attributes></element><element><id>Relation</id><coordinates><x>1235</x><y>1417</y><w>91</w><h>39</h></coordinates><panel_attributes>lt=&lt;-
-group=group-0</panel_attributes><additional_attributes>50;10;10;10</additional_attributes></element><element><id>Relation</id><coordinates><x>1235</x><y>1092</y><w>299</w><h>39</h></coordinates><panel_attributes>lt=&lt;&lt;.
-group=group-0</panel_attributes><additional_attributes>210;10;10;10</additional_attributes></element><element><id>UMLClass</id><coordinates><x>910</x><y>845</y><w>741</w><h>221</h></coordinates><panel_attributes>AllatManager
+group=group-0</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>684</x><y>756</y><w>42</w><h>18</h></coordinates><panel_attributes>lt=&lt;-
+group=group-0</panel_attributes><additional_attributes>10;10;50;10</additional_attributes></element><element><id>Relation</id><coordinates><x>684</x><y>816</y><w>42</w><h>18</h></coordinates><panel_attributes>lt=&lt;-
+group=group-0</panel_attributes><additional_attributes>10;10;50;10</additional_attributes></element><element><id>Relation</id><coordinates><x>684</x><y>858</y><w>66</w><h>36</h></coordinates><panel_attributes>lt=&lt;-
+group=group-0</panel_attributes><additional_attributes>10;40;90;40;90;10</additional_attributes></element><element><id>Relation</id><coordinates><x>588</x><y>756</y><w>42</w><h>18</h></coordinates><panel_attributes>lt=&lt;-
+group=group-0</panel_attributes><additional_attributes>50;10;10;10</additional_attributes></element><element><id>Relation</id><coordinates><x>588</x><y>816</y><w>42</w><h>18</h></coordinates><panel_attributes>lt=&lt;-
+group=group-0</panel_attributes><additional_attributes>50;10;10;10</additional_attributes></element><element><id>Relation</id><coordinates><x>588</x><y>876</y><w>42</w><h>18</h></coordinates><panel_attributes>lt=&lt;-
+group=group-0</panel_attributes><additional_attributes>50;10;10;10</additional_attributes></element><element><id>Relation</id><coordinates><x>588</x><y>726</y><w>138</w><h>18</h></coordinates><panel_attributes>lt=&lt;&lt;.
+group=group-0</panel_attributes><additional_attributes>210;10;10;10</additional_attributes></element><element><id>UMLClass</id><coordinates><x>438</x><y>612</y><w>342</w><h>102</h></coordinates><panel_attributes>AllatManager
 -
 + &lt;&lt;async&gt;&gt; AllAllatJSON() : Promise&lt;IAllat[]&gt;
 
@@ -106,21 +106,21 @@ group=group-0</panel_attributes><additional_attributes>210;10;10;10</additional_
 + &lt;&lt;async&gt;&gt; AllatModositasa( id : number, modositas : Partial&lt;IAllat&gt; ) : Promise&lt;IAllat | undefined&gt;
 
 + &lt;&lt;async&gt;&gt; AllatTorlese( id : number ) : Promise&lt;boolean&gt;
-group=group-0</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>1638</x><y>845</y><w>65</w><h>273</h></coordinates><panel_attributes>lt=&lt;.
+group=group-0</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>774</x><y>612</y><w>30</w><h>126</h></coordinates><panel_attributes>lt=&lt;.
 
-group=group-0</panel_attributes><additional_attributes>30;190;30;10;10;10</additional_attributes></element><element><id>Relation</id><coordinates><x>871</x><y>845</y><w>65</w><h>273</h></coordinates><panel_attributes>lt=&lt;.
+group=group-0</panel_attributes><additional_attributes>30;190;30;10;10;10</additional_attributes></element><element><id>Relation</id><coordinates><x>420</x><y>612</y><w>30</w><h>126</h></coordinates><panel_attributes>lt=&lt;.
 
-group=group-0</panel_attributes><additional_attributes>10;190;10;10;30;10</additional_attributes></element><element><id>UMLNote</id><coordinates><x>1274</x><y>2132</y><w>416</w><h>78</h></coordinates><panel_attributes>A kep tartalma egy url 
+group=group-0</panel_attributes><additional_attributes>10;190;10;10;30;10</additional_attributes></element><element><id>UMLNote</id><coordinates><x>606</x><y>1206</y><w>192</w><h>36</h></coordinates><panel_attributes>A kep tartalma egy url 
 ami rámutat a fajlra ahol 
 a képek találhatoak
 bg=blue
-group=group-0</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>559</x><y>1131</y><w>195</w><h>117</h></coordinates><panel_attributes>&lt;&lt;interafce&gt;&gt;
+group=group-0</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>276</x><y>744</y><w>90</w><h>54</h></coordinates><panel_attributes>&lt;&lt;interafce&gt;&gt;
 IOltas
 -
 + id : number
 + nev : string
 + leiras : string
-group=group-1</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>13</x><y>1144</y><w>325</w><h>338</h></coordinates><panel_attributes>Oltas
+group=group-1</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>24</x><y>750</y><w>150</w><h>156</h></coordinates><panel_attributes>Oltas
 -
 - _id : number
 - _nev : string
@@ -138,8 +138,8 @@ group=group-1</panel_attributes><additional_attributes></additional_attributes><
 
 + set leiras( value : string ) : string
 + get leiras() : string
-group=group-1</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>325</x><y>1131</y><w>260</w><h>39</h></coordinates><panel_attributes>lt=&lt;&lt;.
-group=group-1</panel_attributes><additional_attributes>180;10;10;10</additional_attributes></element><element><id>UMLClass</id><coordinates><x>13</x><y>858</y><w>741</w><h>221</h></coordinates><panel_attributes>OltasManager
+group=group-1</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>168</x><y>744</y><w>120</w><h>18</h></coordinates><panel_attributes>lt=&lt;&lt;.
+group=group-1</panel_attributes><additional_attributes>180;10;10;10</additional_attributes></element><element><id>UMLClass</id><coordinates><x>24</x><y>618</y><w>342</w><h>102</h></coordinates><panel_attributes>OltasManager
 -
 + &lt;&lt;async&gt;&gt; AllOltasJSON() : Promise&lt;IOltas[]&gt;
 
@@ -150,12 +150,12 @@ group=group-1</panel_attributes><additional_attributes>180;10;10;10</additional_
 + &lt;&lt;async&gt;&gt; OltasModositasa( id : number, modositas : Partial&lt;IOltas&gt; ) : Promise&lt;IOltas | undefined&gt;
 
 + &lt;&lt;async&gt;&gt; OltasTorlese( id : number ) : Promise&lt;boolean&gt;
-group=group-1</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>637</x><y>1066</y><w>39</w><h>91</h></coordinates><panel_attributes>lt=&lt;.
+group=group-1</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>312</x><y>714</y><w>18</w><h>42</h></coordinates><panel_attributes>lt=&lt;.
 
-group=group-1</panel_attributes><additional_attributes>10;50;10;10</additional_attributes></element><element><id>Relation</id><coordinates><x>169</x><y>1066</y><w>39</w><h>104</h></coordinates><panel_attributes>lt=&lt;.
+group=group-1</panel_attributes><additional_attributes>10;50;10;10</additional_attributes></element><element><id>Relation</id><coordinates><x>96</x><y>714</y><w>18</w><h>48</h></coordinates><panel_attributes>lt=&lt;.
 
-group=group-1</panel_attributes><additional_attributes>10;60;10;10</additional_attributes></element><element><id>UMLClass</id><coordinates><x>0</x><y>819</y><w>767</w><h>676</h></coordinates><panel_attributes>OltasHandler
-group=group-1</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>2470</x><y>1196</y><w>195</w><h>234</h></coordinates><panel_attributes>&lt;&lt;interafce&gt;&gt;
+group=group-1</panel_attributes><additional_attributes>10;60;10;10</additional_attributes></element><element><id>UMLClass</id><coordinates><x>18</x><y>600</y><w>354</w><h>312</h></coordinates><panel_attributes>OltasHandler
+group=group-1</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>1158</x><y>774</y><w>90</w><h>108</h></coordinates><panel_attributes>&lt;&lt;interafce&gt;&gt;
 IFelhasznalo
 -
 + id : number
@@ -167,12 +167,12 @@ IFelhasznalo
 + szuletesiDatum : Date
 + regisztracioDatuma : Date
 + jelszo : hashstring
-group=group-2</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>2275</x><y>1274</y><w>143</w><h>104</h></coordinates><panel_attributes>&lt;&lt;enumeration&gt;&gt;
+group=group-2</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>1068</x><y>810</y><w>66</w><h>48</h></coordinates><panel_attributes>&lt;&lt;enumeration&gt;&gt;
 Erang
 -
 Felhasznalo
 Admin
-group=group-2</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>1807</x><y>1196</y><w>416</w><h>754</h></coordinates><panel_attributes>Felhasznalo
+group=group-2</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>852</x><y>774</y><w>192</w><h>348</h></coordinates><panel_attributes>Felhasznalo
 -
 - _id : number
 - _rang : Erang
@@ -212,10 +212,10 @@ group=group-2</panel_attributes><additional_attributes></additional_attributes><
 + set jelszo( value : hashstring ) : hashstring
 + get jelszo() : hashstring
 
-group=group-2</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>2405</x><y>1287</y><w>91</w><h>39</h></coordinates><panel_attributes>lt=&lt;-
-group=group-2</panel_attributes><additional_attributes>10;10;50;10</additional_attributes></element><element><id>Relation</id><coordinates><x>2210</x><y>1287</y><w>91</w><h>39</h></coordinates><panel_attributes>lt=&lt;-
-group=group-2</panel_attributes><additional_attributes>50;10;10;10</additional_attributes></element><element><id>Relation</id><coordinates><x>2210</x><y>1196</y><w>286</w><h>39</h></coordinates><panel_attributes>lt=&lt;&lt;.
-group=group-2</panel_attributes><additional_attributes>200;10;10;10</additional_attributes></element><element><id>UMLClass</id><coordinates><x>1794</x><y>858</y><w>897</w><h>260</h></coordinates><panel_attributes>FelhasznaloManager
+group=group-2</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>1128</x><y>816</y><w>42</w><h>18</h></coordinates><panel_attributes>lt=&lt;-
+group=group-2</panel_attributes><additional_attributes>10;10;50;10</additional_attributes></element><element><id>Relation</id><coordinates><x>1038</x><y>816</y><w>42</w><h>18</h></coordinates><panel_attributes>lt=&lt;-
+group=group-2</panel_attributes><additional_attributes>50;10;10;10</additional_attributes></element><element><id>Relation</id><coordinates><x>1038</x><y>774</y><w>132</w><h>18</h></coordinates><panel_attributes>lt=&lt;&lt;.
+group=group-2</panel_attributes><additional_attributes>200;10;10;10</additional_attributes></element><element><id>UMLClass</id><coordinates><x>846</x><y>618</y><w>414</w><h>120</h></coordinates><panel_attributes>FelhasznaloManager
 -
 + &lt;&lt;async&gt;&gt; AllFelhasznaloJSON() : Promise&lt;IFelhasznalo[]&gt;
 
@@ -228,19 +228,19 @@ group=group-2</panel_attributes><additional_attributes>200;10;10;10</additional_
 + &lt;&lt;async&gt;&gt; FelhasznaloTorlese( id : number ) : Promise&lt;boolean&gt;
 
 + &lt;&lt;async&gt;&gt; FelhasznaloBejelentkezes( id : number, jelszo: hash ) : Promise&lt;boolean&gt;
-group=group-2</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>2002</x><y>1105</y><w>39</w><h>117</h></coordinates><panel_attributes>lt=&lt;.
+group=group-2</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>942</x><y>732</y><w>18</w><h>54</h></coordinates><panel_attributes>lt=&lt;.
 
-group=group-2</panel_attributes><additional_attributes>10;70;10;10</additional_attributes></element><element><id>Relation</id><coordinates><x>2548</x><y>1105</y><w>39</w><h>117</h></coordinates><panel_attributes>lt=&lt;.
+group=group-2</panel_attributes><additional_attributes>10;70;10;10</additional_attributes></element><element><id>Relation</id><coordinates><x>1194</x><y>732</y><w>18</w><h>54</h></coordinates><panel_attributes>lt=&lt;.
 
-group=group-2</panel_attributes><additional_attributes>10;70;10;10</additional_attributes></element><element><id>UMLClass</id><coordinates><x>1781</x><y>819</y><w>923</w><h>1144</h></coordinates><panel_attributes>FelhasznaloHandler
-group=group-2</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>1911</x><y>312</y><w>208</w><h>143</h></coordinates><panel_attributes>&lt;&lt;interafce&gt;&gt;
+group=group-2</panel_attributes><additional_attributes>10;70;10;10</additional_attributes></element><element><id>UMLClass</id><coordinates><x>840</x><y>600</y><w>426</w><h>528</h></coordinates><panel_attributes>FelhasznaloHandler
+group=group-2</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>906</x><y>366</y><w>96</w><h>66</h></coordinates><panel_attributes>&lt;&lt;interafce&gt;&gt;
 IKerelem
 -
 + id : number
 + felhasznalo_ID : number
 + allat_ID : number
 + kerelemTipus : Ekerelem
-group=group-6</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>1378</x><y>325</y><w>325</w><h>416</h></coordinates><panel_attributes>Kerelem
+group=group-6</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>660</x><y>372</y><w>150</w><h>192</h></coordinates><panel_attributes>Kerelem
 -
 - _id : number
 - _felhasznalo_ID : number
@@ -262,8 +262,8 @@ group=group-6</panel_attributes><additional_attributes></additional_attributes><
 
 + set kerelemTipus( value : Ekerelem ) : Ekerelem
 + get kerelemTipus() : Ekerelem
-group=group-6</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>1690</x><y>312</y><w>247</w><h>39</h></coordinates><panel_attributes>lt=&lt;&lt;.
-group=group-6</panel_attributes><additional_attributes>170;10;10;10</additional_attributes></element><element><id>UMLClass</id><coordinates><x>1378</x><y>39</y><w>741</w><h>221</h></coordinates><panel_attributes>KerelemManager
+group=group-6</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>804</x><y>366</y><w>114</w><h>18</h></coordinates><panel_attributes>lt=&lt;&lt;.
+group=group-6</panel_attributes><additional_attributes>170;10;10;10</additional_attributes></element><element><id>UMLClass</id><coordinates><x>660</x><y>240</y><w>342</w><h>102</h></coordinates><panel_attributes>KerelemManager
 -
 + &lt;&lt;async&gt;&gt; AllOrokbefogadasKerelemJSON() : Promise&lt;IKerelem[]&gt;
 
@@ -274,18 +274,18 @@ group=group-6</panel_attributes><additional_attributes>170;10;10;10</additional_
 + &lt;&lt;async&gt;&gt; KerelemHozzaadasa( kerelem : Partial&lt;IKerelem&gt; ) : Promise&lt;IKerelem | undefined&gt;
 
 + &lt;&lt;async&gt;&gt; KerelemTorleseByAllatId( id : number ) : Promise&lt;boolean&gt;
-group=group-6</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>2002</x><y>247</y><w>39</w><h>91</h></coordinates><panel_attributes>lt=&lt;.
+group=group-6</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>948</x><y>336</y><w>18</w><h>42</h></coordinates><panel_attributes>lt=&lt;.
 
-group=group-6</panel_attributes><additional_attributes>10;50;10;10</additional_attributes></element><element><id>Relation</id><coordinates><x>1534</x><y>247</y><w>39</w><h>104</h></coordinates><panel_attributes>lt=&lt;.
+group=group-6</panel_attributes><additional_attributes>10;50;10;10</additional_attributes></element><element><id>Relation</id><coordinates><x>732</x><y>336</y><w>18</w><h>48</h></coordinates><panel_attributes>lt=&lt;.
 
-group=group-6</panel_attributes><additional_attributes>10;60;10;10</additional_attributes></element><element><id>UMLClass</id><coordinates><x>1365</x><y>0</y><w>767</w><h>754</h></coordinates><panel_attributes>KerelemHandler
-group=group-6</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>1014</x><y>377</y><w>195</w><h>117</h></coordinates><panel_attributes>&lt;&lt;interafce&gt;&gt;
+group=group-6</panel_attributes><additional_attributes>10;60;10;10</additional_attributes></element><element><id>UMLClass</id><coordinates><x>654</x><y>222</y><w>354</w><h>348</h></coordinates><panel_attributes>KerelemHandler
+group=group-6</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>474</x><y>402</y><w>90</w><h>54</h></coordinates><panel_attributes>&lt;&lt;interafce&gt;&gt;
 IVedelem
 -
 + id : number
 + allat_ID : number
 + oltas_ID : number
-group=group-5</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>468</x><y>390</y><w>325</w><h>338</h></coordinates><panel_attributes>Vedelem
+group=group-5</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>222</x><y>408</y><w>150</w><h>156</h></coordinates><panel_attributes>Vedelem
 -
 - _id : number
 - _allat_ID : number
@@ -303,8 +303,8 @@ group=group-5</panel_attributes><additional_attributes></additional_attributes><
 
 + set oltas_ID( value : number ) : number
 + get oltas_ID() : number
-group=group-5</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>780</x><y>377</y><w>260</w><h>39</h></coordinates><panel_attributes>lt=&lt;&lt;.
-group=group-5</panel_attributes><additional_attributes>180;10;10;10</additional_attributes></element><element><id>UMLClass</id><coordinates><x>468</x><y>104</y><w>741</w><h>195</h></coordinates><panel_attributes>VedelemManager
+group=group-5</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>366</x><y>402</y><w>120</w><h>18</h></coordinates><panel_attributes>lt=&lt;&lt;.
+group=group-5</panel_attributes><additional_attributes>180;10;10;10</additional_attributes></element><element><id>UMLClass</id><coordinates><x>222</x><y>276</y><w>342</w><h>90</h></coordinates><panel_attributes>VedelemManager
 -
 + &lt;&lt;async&gt;&gt; AllVedelemJSON() : Promise&lt;IVedelem[]&gt;
 
@@ -313,24 +313,24 @@ group=group-5</panel_attributes><additional_attributes>180;10;10;10</additional_
 + &lt;&lt;async&gt;&gt; VedelemHozzaadasa( vedelem : Partial&lt;IVedelem&gt; ) : Promise&lt;IVedelem | undefined&gt;
 
 + &lt;&lt;async&gt;&gt; VedelemTorleseByAllatId( id : number ) : Promise&lt;boolean&gt;
-group=group-5</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>1092</x><y>286</y><w>39</w><h>117</h></coordinates><panel_attributes>lt=&lt;.
+group=group-5</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>510</x><y>360</y><w>18</w><h>54</h></coordinates><panel_attributes>lt=&lt;.
 
-group=group-5</panel_attributes><additional_attributes>10;70;10;10</additional_attributes></element><element><id>Relation</id><coordinates><x>624</x><y>286</y><w>39</w><h>130</h></coordinates><panel_attributes>lt=&lt;.
+group=group-5</panel_attributes><additional_attributes>10;70;10;10</additional_attributes></element><element><id>Relation</id><coordinates><x>294</x><y>360</y><w>18</w><h>60</h></coordinates><panel_attributes>lt=&lt;.
 
-group=group-5</panel_attributes><additional_attributes>10;80;10;10</additional_attributes></element><element><id>UMLClass</id><coordinates><x>455</x><y>65</y><w>767</w><h>676</h></coordinates><panel_attributes>VedelemHandler
-group=group-5</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>1742</x><y>351</y><w>130</w><h>104</h></coordinates><panel_attributes>&lt;&lt;enumeration&gt;&gt;
+group=group-5</panel_attributes><additional_attributes>10;80;10;10</additional_attributes></element><element><id>UMLClass</id><coordinates><x>216</x><y>258</y><w>354</w><h>312</h></coordinates><panel_attributes>VedelemHandler
+group=group-5</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>828</x><y>384</y><w>60</w><h>48</h></coordinates><panel_attributes>&lt;&lt;enumeration&gt;&gt;
 Ekerelem
 -
 Leadas
 Orokbefogadas
-group=group-6</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>1859</x><y>364</y><w>78</w><h>39</h></coordinates><panel_attributes>lt=&lt;-
-group=group-6</panel_attributes><additional_attributes>10;10;40;10</additional_attributes></element><element><id>UMLClass</id><coordinates><x>1300</x><y>1560</y><w>156</w><h>143</h></coordinates><panel_attributes>&lt;&lt;enumeration&gt;&gt;
+group=group-6</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>882</x><y>390</y><w>36</w><h>18</h></coordinates><panel_attributes>lt=&lt;-
+group=group-6</panel_attributes><additional_attributes>10;10;40;10</additional_attributes></element><element><id>UMLClass</id><coordinates><x>618</x><y>942</y><w>72</w><h>66</h></coordinates><panel_attributes>&lt;&lt;enumeration&gt;&gt;
 Eivar
 -
 Nosteny
 Him
-group=group-0</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>1443</x><y>1378</y><w>234</w><h>234</h></coordinates><panel_attributes>lt=&lt;-
-group=group-0</panel_attributes><additional_attributes>10;160;160;160;160;10</additional_attributes></element><element><id>Relation</id><coordinates><x>1235</x><y>1573</y><w>91</w><h>39</h></coordinates><panel_attributes>lt=&lt;-
-group=group-0</panel_attributes><additional_attributes>50;10;10;10</additional_attributes></element><element><id>UMLClass</id><coordinates><x>156</x><y>676</y><w>234</w><h>65</h></coordinates><panel_attributes>Config
+group=group-0</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>684</x><y>858</y><w>108</w><h>108</h></coordinates><panel_attributes>lt=&lt;-
+group=group-0</panel_attributes><additional_attributes>10;160;160;160;160;10</additional_attributes></element><element><id>Relation</id><coordinates><x>588</x><y>948</y><w>42</w><h>18</h></coordinates><panel_attributes>lt=&lt;-
+group=group-0</panel_attributes><additional_attributes>50;10;10;10</additional_attributes></element><element><id>UMLClass</id><coordinates><x>18</x><y>534</y><w>108</w><h>30</h></coordinates><panel_attributes>Config
 -
 + constructor Config(): Config</panel_attributes><additional_attributes></additional_attributes></element></diagram>
