@@ -1,5 +1,5 @@
 import {Router} from "express";
-import { getDefault } from "../controller/defaultRoot.ts";
+import { getDefault } from "../controller/defaultController.ts";
 
 const router : Router = Router();
 
