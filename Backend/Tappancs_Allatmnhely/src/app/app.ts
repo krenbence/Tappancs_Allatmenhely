@@ -17,10 +17,10 @@ app.use(cors({
 }));//kesebb security miatt csinalok tokent
 
 app.use(router);
-app.use(allatRouter);
-app.use(felhasznaloRouter);
-app.use(oltasRouter);
-app.use(kerelemRouter);
-app.use(vedelemRouter);
+app.use("/api",allatRouter);
+app.use("/api",felhasznaloRouter);
+app.use("/api",oltasRouter);
+app.use("/api",kerelemRouter);
+app.use("/api",vedelemRouter);
 
 export default app;
