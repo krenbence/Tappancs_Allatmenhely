@@ -108,3 +108,44 @@
         display: none;
     }
 }
+
+.navbar {
+  width: min(93%, 1440px);
+}
+
+.navbar-logo {
+  font-size: 18px;
+}
+
+.navbar-logo img {
+  display: block;
+  flex: 0 0 40px;
+  width: 40px;
+  height: 40px;
+}
+
+.navbar-links {
+  gap: clamp(18px, 3.3vw, 48px);
+}
+
+.navbar-links a {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+@media (max-width: 992px) {
+  .navbar-links {
+    gap: 20px;
+  }
+
+  .navbar-links a {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    width: calc(100% - 24px);
+    margin: 12px auto;
+  }
+}
