@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "react-router";
 import logo from "../../images/Logo.png";
 
 export function Navbar(){
@@ -12,9 +13,10 @@ export function Navbar(){
             </a>
 
             <div className={`navbar-links ${menuOpen ? "active" : ""}`}>
-                <a href="#orokbefogadas" onClick={() => setMenuOpen(false)}>
+
+                <Link to="/orokbefogadas" onClick={() => setMenuOpen(false)}>
                     Örökbefogadás
-                </a>
+                </Link>
 
                 <a href="#allatleadas" onClick={() => setMenuOpen(false)}>
                     Állatleadás

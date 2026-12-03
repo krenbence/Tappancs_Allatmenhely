@@ -1,0 +1,350 @@
+.orokbefogadas-oldal {
+  padding-bottom: 48px;
+}
+
+.orok-hero,
+.orok-szuro,
+.orok-allatok {
+  width: min(90%, 1296px);
+  margin-inline: auto;
+}
+
+.orok-hero {
+  padding: 48px 40px 72px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 48px;
+}
+
+.orok-felirat {
+  margin-bottom: 14px;
+  color: #75503c;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.orok-hero h1 {
+  margin: 0 0 14px;
+  color: #19382e;
+  font-family: Georgia, serif;
+  font-size: clamp(40px, 4vw, 58px);
+  line-height: 1.08;
+}
+
+.orok-hero-szoveg > p:not(.orok-felirat) {
+  max-width: 560px;
+  margin-bottom: 24px;
+  color: #68756b;
+  line-height: 1.55;
+}
+
+.feltetelek-gomb,
+.szures-gomb {
+  min-height: 44px;
+  padding: 12px 18px;
+  border: 0;
+  border-radius: 4px;
+  background: #704b37;
+  color: #fff;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.allat-szam-kartya {
+  min-height: 280px;
+  padding: 48px 42px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 22px;
+  background: #214737;
+  color: #fff;
+}
+
+.allat-szam-kartya strong {
+  font-family: Georgia, serif;
+  font-size: clamp(64px, 7vw, 88px);
+  line-height: 1;
+}
+
+.allat-szam-kartya span {
+  font-size: 18px;
+}
+
+.orok-szuro {
+  margin-bottom: 36px;
+  padding: 22px 24px 28px;
+  border: 1px solid #d5cfbf;
+  border-radius: 4px;
+}
+
+.orok-szuro h2 {
+  margin-bottom: 18px;
+  font-size: 18px;
+}
+
+.szuro-racs {
+  display: grid;
+  grid-template-columns: 1fr 1.25fr 1fr 1.15fr;
+  align-items: end;
+  gap: 22px 20px;
+}
+
+.szuro-racs > label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #59665e;
+  font-size: 13px;
+}
+
+.szuro-racs select {
+  min-height: 42px;
+  padding: 0 12px;
+  border: 1px solid #d5cfbf;
+  border-radius: 4px;
+  background: #f5f3eb;
+  color: #263b32;
+  font: inherit;
+}
+
+.eletkor-szuro span {
+  color: #263b32;
+}
+
+.eletkor-szuro input {
+  accent-color: #69865c;
+}
+
+.szuro-racs fieldset {
+  min-height: 62px;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+  border: 0;
+}
+
+.szuro-racs legend {
+  margin-bottom: 9px;
+  color: #59665e;
+  font-size: 13px;
+}
+
+.jelolo {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+}
+
+.jelolo input {
+  accent-color: #285d48;
+}
+
+.szures-gomb {
+  justify-self: end;
+  min-width: 100px;
+}
+
+.orok-allatok {
+  padding-top: 2px;
+}
+
+.allatok-fejlec {
+  margin-bottom: 20px;
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.allatok-fejlec h2 {
+  margin-bottom: 7px;
+  color: #19382e;
+  font-family: Georgia, serif;
+  font-size: clamp(25px, 3vw, 32px);
+}
+
+.allatok-fejlec p,
+.rendezes {
+  color: #68756b;
+  font-size: 14px;
+}
+
+.rendezes {
+  white-space: nowrap;
+}
+
+.allat-racs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px 30px;
+}
+
+.orok-allat-kartya {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #cbc8b9;
+  background: #fffefa;
+}
+
+.allat-kep-resz {
+  position: relative;
+  height: 150px;
+  overflow: hidden;
+  background: #dfe3d6;
+}
+
+.allat-kep-resz img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center 30%;
+}
+
+.allat-kep-resz span {
+  position: absolute;
+  top: 12px;
+  left: 14px;
+  padding: 5px 8px;
+  background: rgb(255 254 250 / 88%);
+  color: #214737;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.allat-kartya-szoveg {
+  min-height: 150px;
+  padding: 16px;
+}
+
+.allat-kartya-szoveg h3 {
+  margin-bottom: 5px;
+  color: #263b32;
+  font-size: 20px;
+}
+
+.allat-meta {
+  margin-bottom: 11px;
+  color: #704b37;
+  font-size: 12px;
+}
+
+.allat-leiras {
+  color: #68756b;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+@media (max-width: 900px) {
+  .orok-hero {
+    padding-inline: 12px;
+    gap: 28px;
+  }
+
+  .szuro-racs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .allat-racs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .allatok-fejlec {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 600px) {
+  .orok-hero {
+    padding: 36px 0 44px;
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .allat-szam-kartya {
+    min-height: 180px;
+    padding: 28px;
+    gap: 12px;
+  }
+
+  .orok-szuro {
+    padding: 18px;
+  }
+
+  .szuro-racs,
+  .allat-racs {
+    grid-template-columns: 1fr;
+  }
+
+  .szures-gomb {
+    justify-self: stretch;
+  }
+
+  .rendezes {
+    width: 100%;
+  }
+}
+
+.eletkor-szuro {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.eletkor-kijelzes {
+  color: #263b32;
+}
+
+.eletkor-range.range-slider {
+  width: 100%;
+  height: 8px;
+  margin: 8px 0 4px;
+  border-radius: 999px;
+  background: #d5cfbf;
+}
+
+.eletkor-range .range-slider__range {
+  background: #69865c;
+}
+
+.eletkor-range .range-slider__thumb {
+  width: 18px;
+  height: 18px;
+  border: 2px solid #fffefa;
+  background: #69865c;
+  box-shadow: 0 0 0 1px #69865c;
+}
+
+.eletkor-range .range-slider__thumb:focus-visible {
+  outline: 3px solid #214737;
+  outline-offset: 3px;
+}
+
+.szuro-gomb-sor {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.szuro-gomb-sor .szures-gomb {
+  min-width: 100px;
+}
+
+@media (max-width: 600px) {
+  .szuro-gomb-sor {
+    grid-column: 1 / -1;
+  }
+
+  .szuro-gomb-sor .szures-gomb {
+    width: 100%;
+  }
+}
