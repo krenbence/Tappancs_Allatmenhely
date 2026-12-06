@@ -12,28 +12,28 @@ export enum EKerelem {
 
 //az alap állapot az hogy orokbefogadható ezert 0, de elötte le kell adnija valakinek és aztan örökbefogadni
 export enum EStatusz {
-    Leadasban = -1,
-    Orokbefogadhato = 0,
-    Orokbefogadasban = 1
+    Leadasban = 'Leadásban',
+    Orokbefogadhato = 'Örökbefogadható',
+    Orokbefogadasban ='Örökbefogadásban'
 };
 
 export enum EMeret {
-    Kicsi = 1,//35cm alatt kicsinek számít egy kutya
-    Kozepes = 2,//35-60 cm-ig kozepes számít egy kutya
-    Nagy = 3//60cm-től nagynak
+    Kicsi = 'Kicsi',//35cm alatt kicsinek számít egy kutya
+    Kozepes = 'Közepes',//35-60 cm-ig kozepes számít egy kutya
+    Nagy = 'Nagy'//60cm-től nagynak
 }
 
 export enum EFaj {
-    Kutya = 1,
-    Macska = 2,
-    Nyul = 3,
-    Tengerimalac = 4
+    Kutya = "Kutya",
+    Macska = "Macska",
+    Nyul = "Nyúl",
+    Tengerimalac = "Tengerimalac"
 };
 
 //booleanhoz hasonloan kezelem
 export enum EIvar {
-    Nosteny = 0,
-    Him = 1
+    Nosteny = "Nőstény",
+    Him = "Hím"
 };
 
 //Hibakezelesek és visszatérések miatt
