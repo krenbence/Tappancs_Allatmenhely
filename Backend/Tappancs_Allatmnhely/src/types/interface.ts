@@ -1,17 +1,17 @@
-import { EStatusz,EFaj,EIvar,EKerelem,EMeret,ERang } from "./Enums.ts";
+import { EStatusz,EFaj,EIvar,EKerelem,EMeret,ERang } from "./enum.ts";
 
 //fő táblák:
 export interface IAllat {
     id: number | null;
     nev: string; 
-    tatusz: EStatusz;
+    statusz: EStatusz;
     ivar: EIvar;
     meret: EMeret;
     szuletett: Date;
     leiras: string;
-    kep: string;
+    kep: string | null;
     ivartalanitva: boolean;
-    chip: number;
+    chip: string | null;
 };
 
 export interface IFelhasznalo {
@@ -51,13 +51,13 @@ export interface IKerelmek {
     kerelemTipusa:EKerelem;
 };
 
-export interface IVedelem {
+export interface IVedelmek {
     id:number | null;
     allatId:number;
     oltasId:number;
 };
 
-export interface IAllatEsFaja{
+export interface IAllatFajtai{
     id:number | null;
     allatId:number;
     fajtaId:number;
