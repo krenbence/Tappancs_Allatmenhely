@@ -38,7 +38,7 @@ export enum EIvar {
 
 //Hibakezelesek és visszatérések miatt
 export enum EStatusCode {
-    Success = 200,
+    OK = 200,
     Created = 201,
     Accepted = 202,
     NoContent = 204,
