@@ -1,5 +1,7 @@
 import { EStatusz,EFaj,EIvar,EKerelem,EMeret,ERang } from "./enum.ts";
+import type { FajtaApi, OltasApi} from "./type.ts";
 
+//#region SQL illesztés
 //fő táblák:
 export interface IAllat {
     id: number | null;
@@ -62,3 +64,12 @@ export interface IAllatFajtai{
     allatId:number;
     fajtaId:number;
 };
+//#endregion
+
+//#region api respond combináció
+export interface IAllatApi extends IAllat{
+    faj:EFaj,
+    oltas:OltasApi[],
+    fajta:FajtaApi[]
+}
+//#endregion
