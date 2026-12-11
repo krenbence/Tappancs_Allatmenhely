@@ -3,13 +3,13 @@ import { deleteOltasTorlese, getEgyOltas, getOsszesOltas, patchOltasModositasa, 
 
 const oltasRouter : Router = Router();
 
-oltasRouter.get("/oltasok",getOsszesOltas);
-oltasRouter.get("/oltas/:id",getEgyOltas);
+oltasRouter.get("/oltasok",getOsszesOltas);//latogato jog
+oltasRouter.get("/oltas/:id",getEgyOltas);//latogato jog
 
-oltasRouter.post("/oltas",postUjOltas);
+oltasRouter.post("/oltas",postUjOltas);//admin jog
 
-oltasRouter.patch("/oltas/:id",patchOltasModositasa);
+oltasRouter.patch("/oltas/:id",patchOltasModositasa);//admin jog
 
-oltasRouter.delete("/oltas/:id",deleteOltasTorlese);
+oltasRouter.delete("/oltas/:id",deleteOltasTorlese);//admin jog
 
 export default oltasRouter;
