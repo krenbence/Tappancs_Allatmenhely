@@ -3,14 +3,14 @@ import { deleteFelhasznaloTorlese, getEgyFelhasznalo, getOsszesFelhasznalo, patc
 
 const felhasznaloRouter : Router = Router();
 
-felhasznaloRouter.get("/felhasznalok",getOsszesFelhasznalo);
-felhasznaloRouter.get("/felhasznalo/:id",getEgyFelhasznalo);
+felhasznaloRouter.get("/felhasznalok",getOsszesFelhasznalo);//admin jog
+felhasznaloRouter.get("/felhasznalo/:id",getEgyFelhasznalo);//felhasznalo jog
 
-felhasznaloRouter.post("/felhasznalo/regisztracio",postRegisztracio);
-felhasznaloRouter.post("/felhasznalo/bejelentkezes",postBejelentkezes);
+felhasznaloRouter.post("/felhasznalo/regisztracio",postRegisztracio);//latogato jog
+felhasznaloRouter.post("/felhasznalo/bejelentkezes",postBejelentkezes);//felhasznalo jog
 
-felhasznaloRouter.patch("/felhasznalo/:id",patchFelhasznaloModositasa);
+felhasznaloRouter.patch("/felhasznalo/:id",patchFelhasznaloModositasa);//felhasznalo jog
 
-felhasznaloRouter.delete("/felhasznalo/:id",deleteFelhasznaloTorlese);
+felhasznaloRouter.delete("/felhasznalo/:id",deleteFelhasznaloTorlese);//felhasznalo jog
 
 export default felhasznaloRouter;

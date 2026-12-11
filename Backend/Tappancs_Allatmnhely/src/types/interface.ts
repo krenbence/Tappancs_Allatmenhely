@@ -1,5 +1,5 @@
 import { EStatusz,EFaj,EIvar,EKerelem,EMeret,ERang } from "./enum.ts";
-import type { FajtaApi, OltasApi} from "./type.ts";
+import type { FajtaApi, FelhApiRes, OltasApi} from "./type.ts";
 import type { Request } from "express";
 import type { JwtPayload } from "jsonwebtoken";
 
@@ -68,16 +68,20 @@ export interface IAllatFajtai{
 };
 //#endregion
 
-//#region api respond combináció
+//#region respondok:
 export interface IAllatApi extends IAllat{
     faj:EFaj,
-    oltas:OltasApi[],
-    fajta:FajtaApi[]
+    oltasok:OltasApi[],
+    fajtak:FajtaApi[]
 }
 //#endregion
 
-//#region request kibovites
+//#region requestek:
+export interface Token extends JwtPayload{
+    rang:ERang
+}
+
 export interface AuthRequest extends Request{
-    user?: string | JwtPayload;
+    user?: Token;
 }
 //#endregion

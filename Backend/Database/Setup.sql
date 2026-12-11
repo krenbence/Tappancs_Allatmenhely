@@ -16,7 +16,7 @@ CREATE TABLE Allat (
 
 CREATE TABLE Felhasznalo (
     id INT AUTO_INCREMENT PRIMARY KEY,
-    rang boolean NOT NULL DEFAULT False,
+    rang ENUM('Felhasználó','Admin') NOT NULL DEFAULT 'Felhasználó',
     vezeteknev VARCHAR(50) NOT NULL CHECK (TRIM(vezeteknev) <> ''),
     keresztnev VARCHAR(50) NOT NULL CHECK (TRIM(keresztnev) <> ''),
     email VARCHAR(255) NOT NULL UNIQUE CHECK (email REGEXP '^[^@]+@[^@]+\.[^@]+$'),
@@ -48,7 +48,7 @@ CREATE TABLE Kerelmek (
     id INT AUTO_INCREMENT PRIMARY KEY,
     felhasznaloId INT NOT NULL,
     allatId INT NOT NULL,
-    kerelemTipusa BOOLEAN NOT NULL DEFAULT FALSE,
+    kerelemTipusa ENUM('Leadás','Örökbefogadás') NOT NULL,
     CONSTRAINT fk_kerelem_felhasznaloId FOREIGN KEY (felhasznaloId) REFERENCES Felhasznalo(id),
     CONSTRAINT fk_kerelem_allatId FOREIGN KEY (allatId) REFERENCES Allat(id)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_hungarian_ci;

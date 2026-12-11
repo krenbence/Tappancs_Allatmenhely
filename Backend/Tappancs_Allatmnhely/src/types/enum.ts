@@ -1,13 +1,13 @@
 //booleanhoz hasonloan kezelem
 export enum ERang {
-    Felhasznalo = 0,
-    Admin = 1
+    Felhasznalo = 'Felhasználó',
+    Admin = 'Admin'
 };
 
 //booleanhoz hasonloan kezelem
 export enum EKerelem {
-    Leadas = 0,
-    Orokbefogadas = 1
+    Leadas = 'Leadás',
+    Orokbefogadas = 'Örökbefogadas'
 };
 
 //az alap állapot az hogy orokbefogadható ezert 0, de elötte le kell adnija valakinek és aztan örökbefogadni
@@ -47,6 +47,7 @@ export enum EStatusCode {
 
     BadRequest = 400,
     Unauthorized = 401,
+    Forbidden = 403,
     NotFound = 404,
 
     ServerError = 500
