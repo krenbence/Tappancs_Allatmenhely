@@ -1,5 +1,7 @@
 import { EStatusz,EFaj,EIvar,EKerelem,EMeret,ERang } from "./enum.ts";
 import type { FajtaApi, OltasApi} from "./type.ts";
+import type { Request } from "express";
+import type { JwtPayload } from "jsonwebtoken";
 
 //#region SQL illesztés
 //fő táblák:
@@ -71,5 +73,11 @@ export interface IAllatApi extends IAllat{
     faj:EFaj,
     oltas:OltasApi[],
     fajta:FajtaApi[]
+}
+//#endregion
+
+//#region request kibovites
+export interface AuthRequest extends Request{
+    user?: string | JwtPayload;
 }
 //#endregion

@@ -1,5 +1,5 @@
 import {Router} from "express";
-import { deleteAllatTorlese, getEgyAllat, getOsszesAllat, patchAllatModositasa, postUjAllat } from "./allatController.ts";
+import { deleteAllatTorlese, getEgyAllat, getOsszesAllat, patchAllatModositasa, postUjAllat } from "../controller/AllatHandler/allatController.ts";
 
 const allatRouter : Router = Router();
 
