@@ -1,6 +1,6 @@
 import app from "./app.ts";
-import { Port } from "./config.ts";
+import config from "./config.ts";
 
-app.listen(Port,()=>{
+app.listen(config.port,()=>{
     console.log("A szerver fut!");
 });

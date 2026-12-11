@@ -1,5 +1,5 @@
 import {Router} from "express";
-import { deleteOsszesKerelemPerAllat, deleteOsszesKerelemPerFelhasznalo, getEgyFelhasznaloOsszesKerelme, getEgyFelhasznaloOsszesLeadasKerelme, getEgyFelhasznaloOsszesOrokbefogadasKerelme, getOsszesKerelem, getOsszesLeadas, getOsszesOrokbefogadas, postUjKerelem } from "./kerelemController.ts";
+import { deleteOsszesKerelemPerAllat, deleteOsszesKerelemPerFelhasznalo, getEgyFelhasznaloOsszesKerelme, getEgyFelhasznaloOsszesLeadasKerelme, getEgyFelhasznaloOsszesOrokbefogadasKerelme, getOsszesKerelem, getOsszesLeadas, getOsszesOrokbefogadas, postUjKerelem } from "../controller/KerelemHandler/kerelemController.ts";
 
 const kerelemRouter : Router = Router();
 

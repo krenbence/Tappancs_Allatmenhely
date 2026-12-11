@@ -1,5 +1,5 @@
 import {Router} from "express";
-import { deleteFelhasznaloTorlese, getEgyFelhasznalo, getOsszesFelhasznalo, patchFelhasznaloModositasa, postBejelentkezes, postRegisztracio } from "./felhasznaloController.ts";
+import { deleteFelhasznaloTorlese, getEgyFelhasznalo, getOsszesFelhasznalo, patchFelhasznaloModositasa, postBejelentkezes, postRegisztracio } from "../controller/FelhasznaloHandler/felhasznaloController.ts";
 
 const felhasznaloRouter : Router = Router();
 

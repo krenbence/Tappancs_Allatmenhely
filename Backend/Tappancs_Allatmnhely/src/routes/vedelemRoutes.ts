@@ -1,5 +1,5 @@
 import {Router} from "express";
-import { deleteOsszesVedelemPerAllat, getEgyAllatOsszesVedelme, getOsszesVedelem, postUjVedelem } from "./vedelemController.ts";
+import { deleteOsszesVedelemPerAllat, getEgyAllatOsszesVedelme, getOsszesVedelem, postUjVedelem } from "../controller/VedelemHandler/vedelemController.ts";
 
 const vedelemRouter : Router = Router();
 

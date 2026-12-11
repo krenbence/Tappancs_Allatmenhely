@@ -1,5 +1,5 @@
 import {Router} from "express";
-import { deleteOltasTorlese, getEgyOltas, getOsszesOltas, patchOltasModositasa, postUjOltas } from "./oltasController.ts";
+import { deleteOltasTorlese, getEgyOltas, getOsszesOltas, patchOltasModositasa, postUjOltas } from "../controller/OltasHandler/oltasController.ts";
 
 const oltasRouter : Router = Router();
 
