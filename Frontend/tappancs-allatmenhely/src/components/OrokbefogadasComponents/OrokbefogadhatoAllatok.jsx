@@ -7,14 +7,7 @@ export function OrokbefogadhatoAllatok() {
       <div className="allatok-fejlec">
         <div>
           <h2>Gazdira váró állataink</h2>
-          <p>Kutyák keresnek szerető otthont.</p>
         </div>
-
-        <p className="allat-darabszam">
-          {allatok.length} állat várja, hogy megismerd
-        </p>
-
-        <span className="rendezes">Rendezés: Legújabbak ▾</span>
       </div>
 
       <div className="allat-racs">
