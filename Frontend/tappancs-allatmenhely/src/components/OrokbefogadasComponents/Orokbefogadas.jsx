@@ -20,8 +20,8 @@ export function Orokbefogadas() {
             </h1>
 
             <p>
-              Ismerd meg azokat a kutyákat, akik szerető otthonra várnak.
-              Találd meg azt a társat, aki hozzád illik.
+              Ismerd meg azokat a kutyákat, akik szerető otthonra várnak. Találd
+              meg azt a társat, aki hozzád illik.
             </p>
 
             <button className="feltetelek-gomb" type="button">
@@ -38,8 +38,6 @@ export function Orokbefogadas() {
         <Szuro />
         <OrokbefogadhatoAllatok />
       </main>
-
-      <Footer />
     </>
   );
 }

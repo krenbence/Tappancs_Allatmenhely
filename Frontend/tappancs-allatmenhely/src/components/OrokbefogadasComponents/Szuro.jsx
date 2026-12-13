@@ -42,10 +42,8 @@ export function Szuro() {
         <div className="eletkor-szuro">
           <span>Életkor</span>
           <span className="eletkor-kijelzes">
-            {korMinimum}–{korMaximum} év
+            {korMinimum}-{korMaximum} év
           </span>
-
-          
 
           <RangeSlider
             className="eletkor-range"

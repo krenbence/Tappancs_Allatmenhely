@@ -10,8 +10,6 @@ export function Fooldal() {
         <Hero />
         <KutyakCarousel />
       </main>
-
-      <Footer />
     </>
   );
 }

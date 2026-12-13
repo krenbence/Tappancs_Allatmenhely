@@ -41,7 +41,7 @@ export function Kapcsolat() {
 
         <div className="kapcsolat-terkep">
           <iframe
-            title="Tappancs Állatmenhely térképe – Budapest, Váci út 21."
+            title="Tappancs Állatmenhely térképe - Budapest, Váci út 21."
             src="https://maps.google.com/maps?q=Budapest%2C%20V%C3%A1ci%20%C3%BAt%2021&t=&z=15&ie=UTF8&iwloc=&output=embed"
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
@@ -50,17 +50,15 @@ export function Kapcsolat() {
         </div>
 
         <div className="kapcsolat-terkep-link">
-          <Link
-            to="https://www.google.com/maps/search/?api=1&query=Budapest%2C%20V%C3%A1ci%20%C3%BAt%2021"
+          <a
+            href="https://www.google.com/maps/search/?api=1&query=Budapest%2C%20V%C3%A1ci%20%C3%BAt%2021"
             target="_blank"
             rel="noreferrer"
           >
             Útvonal megnyitása a Google Térképen →
-          </Link>
+          </a>
         </div>
       </main>
-
-      <Footer />
     </>
   );
 }

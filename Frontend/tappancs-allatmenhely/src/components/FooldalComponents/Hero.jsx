@@ -14,12 +14,12 @@ export function Hero() {
         </h1>
 
         <p className="hero-leiras">
-          Gazdira váró kutyusok keresnek szerető otthont.
-          Lehet, hogy éppen te vagy az?
+          Gazdira váró kutyusok keresnek szerető otthont. Lehet, hogy éppen te
+          vagy az?
         </p>
 
-        <Link className="gomb gomb-zold" to="/orokbefogadas" onClick={() => setMenuOpen(false)}>
-            Ismerd meg őket
+        <Link className="gomb gomb-zold" to="/orokbefogadas">
+          Ismerd meg őket
         </Link>
       </div>
 
