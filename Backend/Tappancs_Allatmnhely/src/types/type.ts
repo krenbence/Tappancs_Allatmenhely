@@ -1,5 +1,5 @@
 import { EFaj } from "./enum.ts";
-import type { IFelhasznalo, IAllat, IOltas, IFaj, IFajta, IAllatFajtai, IKerelmek, IVedelmek, IAllatApi } from "./interface.ts";
+import type { IFelhasznalo, IAllat, IOltas, IFaj, IFajta, IAllatFajtai, IKerelmek, IVedelmek, IAllatRequest} from "./interface.ts";
 
 //#region Felhasználóhoz type-ok
 export type Bejelentkezes = Required<Pick<IFelhasznalo, "email" | "jelszo">>;
@@ -10,7 +10,7 @@ export type FelhApiRes = Required<Omit<IFelhasznalo, "jelszo">>;
 //#endregion
 
 //#region Allathoz type-ok
-export type AllatFelvetele = Required<Omit<IAllatApi, "id">>;
+export type AllatFelvetele = Required<Omit<IAllatRequest, "id">>;
 
 //api interfacehez
 export type OltasApi = Required<Omit<IOltas, "id">>;

@@ -2,7 +2,7 @@ import jwt from "jsonwebtoken";
 import type { Response, NextFunction } from "express";
 import type { AuthRequest, Token } from "../types/interface.ts";
 import config from "../app/config.ts";
-import { ResponseHandler } from "../helpers/responder.ts";
+import { ResponseHandler } from "../utils/responder.ts";
 import { ERang, EStatusCode } from "../types/enum.ts";
 
 export const tokenEllenor = (req: AuthRequest, res: Response, next: NextFunction) => {
@@ -34,7 +34,7 @@ export const tokenEllenor = (req: AuthRequest, res: Response, next: NextFunction
     next();
 };
 
-export const onlyAdmin = (req: AuthRequest, res: Response, next: NextFunction) =>{
+export const adminEllenor = (req: AuthRequest, res: Response, next: NextFunction) =>{
     try {
         const rang = req.user?.rang;
         if(!rang){
