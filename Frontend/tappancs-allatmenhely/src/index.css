@@ -1,25 +1,23 @@
-
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 html {
-    width: 100%;
-    scroll-behavior: smooth;
+  width: 100%;
 }
 
 body {
-    width: 100%;
-    min-width: 320px;
-    min-height: 100vh;
-    font-family: Arial, sans-serif;
-    background-color: #f5f3eb;
-    color: #263b32;
+  width: 100%;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background-color: #f5f3eb;
+  color: #263b32;
 }
 
 #root {
-    width: 100%;
-    min-height: 100vh;
+  width: 100%;
+  min-height: 100vh;
 }

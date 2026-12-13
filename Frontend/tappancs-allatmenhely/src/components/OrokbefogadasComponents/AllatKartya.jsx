@@ -6,14 +6,16 @@ export function AllatKartya({ allat }) {
     <Link className="orok-allat-kartya-link" to={`/allatok/${allat.id}`}>
       <article className="orok-allat-kartya">
         <div className="allat-kep-resz">
-          <img src={allat.image} alt={`${allat.nev}, gazdira váró kutya`} />
-          <span>GAZDIT KERES / {String(allat.id).padStart(2, "0")}</span>
+          <img
+            src={allat.image || kutyaKep}
+            alt={`${allat.nev}, gazdira váró kutya`}
+          />
         </div>
 
         <div className="allat-kartya-szoveg">
           <h3>{allat.nev}</h3>
           <p className="allat-meta">
-            Kutya · {allat.meret} · {allat.kor} éves
+            {allat.faj} · {allat.meret} · {allat.kor} éves
           </p>
           <p className="allat-leiras">{allat.leiras}</p>
         </div>
