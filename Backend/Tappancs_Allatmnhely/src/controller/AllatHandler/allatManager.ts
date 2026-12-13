@@ -1,13 +1,13 @@
 import config from "../../app/config.ts";
-import type { ResultSetHeader } from "mysql2/promise";
+import type { ResultSetHeader, RowDataPacket } from "mysql2/promise";
 import mysql from "mysql2/promise";
-import type { IAllat, IAllatApi, IAllatFajtai, IOltas, IVedelmek, IFajta} from "../../types/interface.ts";
+import type { IAllat, IAllatFajtai, IOltas, IVedelmek, IFajta, IAllatRequest} from "../../types/interface.ts";
 import { type OltasApi, type FajtaApi, fajMap } from "../../types/type.ts";
 import { EStatusCode, type EFaj } from "../../types/enum.ts";
 
 
 export class AllatManager {
-    /*
+    /*140 select per keres es ezt még for ciklussal akartam xd
     public async OsszesAllat(id: number) : Promise<EStatusCode | IAllatApi[]> {
         const osszesAllat: IAllatApi[] = [];
         try {
@@ -42,6 +42,19 @@ export class AllatManager {
         } catch (error) {
             console.log("OsszesAllatHiba:",error);
             return EStatusCode.ServerError;
+        }
+    }*/
+    /*
+    public async UjAllat(allatApi:IAllatRequest) : Promise<number | EStatusCode>{
+        let kapcs : mysql.Connection | undefined;
+        try {
+            kapcs = await mysql.createConnection(config.database);
+            const [[{}]] = await kapcs.query<RowDataPacket[][]>("CALL uj_Allat(?)",[JSON.stringify(allatApi)]);
+            
+        } catch (error) {
+            return EStatusCode.ServerError;
+        } finally{
+            await kapcs?.end();
         }
     }*/
 }

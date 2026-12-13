@@ -69,10 +69,16 @@ export interface IAllatFajtai{
 //#endregion
 
 //#region respondok:
-export interface IAllatApi extends IAllat{
+export interface IAllatResponse extends IAllat{
     faj:EFaj,
     oltasok:OltasApi[],
     fajtak:FajtaApi[]
+}
+
+export interface IAllatRequest extends IAllat{
+    faj:EFaj,
+    oltasok:number[],//frontend dropdown get routeval
+    fajtak:number[]//frontend dropdown get routeval
 }
 //#endregion
 

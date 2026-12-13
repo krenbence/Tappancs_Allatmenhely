@@ -1,6 +1,6 @@
 CREATE DATABASE IF NOT EXISTS Tappancs_Allatmenhely DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_hungarian_ci;
 USE Tappancs_Allatmenhely;
-
+--tablak
 CREATE TABLE Allat (
     id INT AUTO_INCREMENT PRIMARY KEY,
     nev VARCHAR(50) NOT NULL CHECK (TRIM(nev) <> ''),
@@ -68,3 +68,59 @@ CREATE TABLE AllatFajtai (
     CONSTRAINT fk_af_allatId FOREIGN KEY (allatId) REFERENCES Allat(id),
     CONSTRAINT fk_af_fajtaId FOREIGN KEY (fajtaId) REFERENCES Fajta(id)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_hungarian_ci;
+--Admin
+INSERT INTO Felhasznalo (rang,vezeteknev,keresztnev,email,telefonszam,szuletett,jelszo) VALUES(
+    'Admin','Szalkai','Krisztián','szalkai.krisztian07@gmail.com','06707393477','2007-12-05','test67'
+);
+--Procedurak
+Delimiter $$
+DROP PROCEDURE IF EXISTS uj_Allat;
+CREATE PROCEDURE uj_Allat(IN apiJson JSON,OUT _allatId INT)
+BEGIN
+    DECLARE EXIT HANDLER FOR SQLEXCEPTION
+    BEGIN
+        ROLLBACK;
+        RESIGNAL;
+    END;
+
+    START TRANSACTION;
+        INSERT INTO Allat (nev,statusz,ivar,meret,szuletett,leiras,kep,ivartalanitva,chip) VALUES (
+            apiJson->>'$.nev',
+            COALESCE(apiJson->>'$.statusz','Örökbefogadható'),
+            apiJson->>'$.ivar',
+            apiJson->>'$.meret',
+            apiJson->>'$.szuletett',
+            apiJson->>'$.leiras',
+            NULLIF(apiJson->>'$.kep','null'),
+            COALESCE(JSON_EXTRACT(apiJson, '$.ivartalanitva'), FALSE),
+            NULLIF(apiJson->>'$.chip','null')
+        );
+        SET _allatId=LAST_INSERT_ID();
+
+        INSERT INTO Vedelmek (allatId,oltasId)
+        SELECT _allatId, vedelem.oltasId FROM JSON_TABLE(
+            apiJson,'$.oltasok[*]' COLUMNS (oltasId INT PATH '$')
+        ) AS vedelem;
+
+        IF COALESCE(JSON_LENGTH(apiJson, '$.fajtak'), 0) = 0 OR EXISTS (
+            SELECT 1 
+            FROM JSON_TABLE(
+                apiJson, '$.fajtak[*]' COLUMNS (fajtaId INT PATH '$')
+            ) AS AF
+            LEFT JOIN Fajta f ON f.id = AF.fajtaId
+            LEFT JOIN Faj ON Faj.id = f.fajId
+            WHERE f.id IS NULL 
+            OR Faj.id IS NULL 
+            OR Faj.faj <> apiJson->>'$.faj'
+        ) THEN
+            SIGNAL SQLSTATE '45000'
+            SET MESSAGE_TEXT = 'Érvénytelen fajta vagy a fajta nem egyezik a megadott fajjal';
+        END IF;
+        INSERT INTO AllatFajtai (allatId,fajtaId)
+        SELECT _allatId, AF.fajtaId FROM JSON_TABLE(
+            apiJson,'$.fajtak[*]' COLUMNS (fajtaId INT PATH '$')
+        ) AS AF;
+
+    COMMIT;
+END $$
+DELIMITER ;
