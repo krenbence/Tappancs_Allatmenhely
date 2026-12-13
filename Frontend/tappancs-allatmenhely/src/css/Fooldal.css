@@ -23,7 +23,6 @@
   font-size: 13px;
   font-weight: 700;
   letter-spacing: 0.08em;
-  text-transform: uppercase;
 }
 
 .hero h1,
@@ -255,4 +254,31 @@
     align-items: flex-start;
     flex-direction: column;
   }
+}
+
+.kutya-kartya-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.kutya-kartya {
+  height: 100%;
+  transition:
+    transform 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.kutya-kartya-link:hover .kutya-kartya,
+.kutya-kartya-link:focus-visible .kutya-kartya {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(38, 59, 50, 0.12);
+}
+
+.kutya-adatlap-link {
+  display: inline-block;
+  margin-top: 12px;
+  color: #285d48;
+  font-size: 14px;
+  font-weight: 700;
 }

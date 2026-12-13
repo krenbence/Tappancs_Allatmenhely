@@ -11,8 +11,7 @@ export function KutyakCarousel() {
 
     if (!lista || !kartya) return;
 
-    const tavolsag =
-      Number.parseFloat(getComputedStyle(lista).columnGap) || 0;
+    const tavolsag = Number.parseFloat(getComputedStyle(lista).columnGap) || 0;
 
     lista.scrollBy({
       left: irany * (kartya.offsetWidth + tavolsag),
