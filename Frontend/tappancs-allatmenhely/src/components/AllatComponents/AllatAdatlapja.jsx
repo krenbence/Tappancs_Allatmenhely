@@ -53,9 +53,6 @@ export function AllatAdatlapja() {
             <Link className="adatlap-gomb" to={`/orokbefogadas/${allat.id}`}>
               Örökbefogadom
             </Link>
-            <a className="adatlap-oltas-link" href="#egeszseg">
-              Oltások és egészségügyi adatok <span aria-hidden="true">→</span>
-            </a>
           </div>
         </div>
       </section>
@@ -73,7 +70,7 @@ export function AllatAdatlapja() {
         </dl>
       </section>
 
-      <section className="adatlap-egeszseg" id="egeszseg">
+      <section className="adatlap-egeszseg">
         <h2>Oltások és egészségügyi adatok</h2>
 
         {allat.oltasok?.length ? (

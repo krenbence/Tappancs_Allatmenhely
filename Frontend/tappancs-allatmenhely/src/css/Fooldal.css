@@ -133,6 +133,10 @@
   border: 1px solid #cbc8b9;
   background: #fffefa;
   scroll-snap-align: start;
+    height: 100%;
+  transition:
+    transform 180ms ease,
+    box-shadow 180ms ease;
 }
 
 .kutya-kartya-kep {
@@ -262,12 +266,6 @@
   text-decoration: none;
 }
 
-.kutya-kartya {
-  height: 100%;
-  transition:
-    transform 180ms ease,
-    box-shadow 180ms ease;
-}
 
 .kutya-kartya-link:hover .kutya-kartya,
 .kutya-kartya-link:focus-visible .kutya-kartya {

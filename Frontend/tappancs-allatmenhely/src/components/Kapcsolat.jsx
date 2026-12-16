@@ -34,7 +34,7 @@ export function Kapcsolat() {
 
             <div className="kapcsolat-adatcsoport">
               <h2>Telefonszám</h2>
-              <a href="tel:+36701234567">+36 70 123 4567</a>
+              <a href="tel:+36702371272">+36 70 237 1272</a>
             </div>
           </div>
         </section>
@@ -47,16 +47,6 @@ export function Kapcsolat() {
             referrerPolicy="no-referrer-when-downgrade"
             allowFullScreen
           />
-        </div>
-
-        <div className="kapcsolat-terkep-link">
-          <a
-            href="https://www.google.com/maps/search/?api=1&query=Budapest%2C%20V%C3%A1ci%20%C3%BAt%2021"
-            target="_blank"
-            rel="noreferrer"
-          >
-            Útvonal megnyitása a Google Térképen →
-          </a>
         </div>
       </main>
     </>

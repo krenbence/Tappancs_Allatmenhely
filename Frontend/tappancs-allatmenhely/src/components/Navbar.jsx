@@ -17,9 +17,9 @@ export function Navbar() {
           Örökbefogadás
         </Link>
 
-        <a href="#allatleadas" onClick={() => setMenuOpen(false)}>
+        <Link to="/allatleadas" onClick={() => setMenuOpen(false)}>
           Állatleadás
-        </a>
+        </Link>
 
         <a href="#onkentesseg" onClick={() => setMenuOpen(false)}>
           Önkéntesség

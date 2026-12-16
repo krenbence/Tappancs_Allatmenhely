@@ -7,6 +7,8 @@ import { AllatAdatlapja } from "./components/AllatComponents/AllatAdatlapja";
 import { Kapcsolat } from "./components/Kapcsolat";
 import { Routes, Route } from "react-router";
 import { Footer } from "./components/Footer";
+import { AllatLeadas } from "./components/LeadasComponents/AllatLeadas";
+
 
 function App() {
   return (
@@ -18,6 +20,7 @@ function App() {
         <Route path="/orokbefogadas" element={<Orokbefogadas />} />
         <Route path="/allatok/:id" element={<AllatAdatlapja />} />
         <Route path="/kapcsolat" element={<Kapcsolat />} />
+        <Route path="/allatleadas" element={<AllatLeadas />} />
       </Routes>
 
       <Footer />

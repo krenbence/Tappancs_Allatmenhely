@@ -11,7 +11,7 @@ export function KutyaKartya({ kutya }) {
       <article className="kutya-kartya">
         <img
           className="kutya-kartya-kep"
-          src={kutya.image || kutyaKep}
+          src={kutyaKep}
           alt={`${kutya.nev}, gazdira váró kutya`}
         />
 

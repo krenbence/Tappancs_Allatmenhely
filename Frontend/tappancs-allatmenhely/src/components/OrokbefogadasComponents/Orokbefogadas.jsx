@@ -1,6 +1,5 @@
 import "../../css/Fooldal.css";
 import "../../css/Orokbefogadas.css";
-import { Footer } from "../Footer";
 import { Szuro } from "./Szuro";
 import { OrokbefogadhatoAllatok } from "./OrokbefogadhatoAllatok";
 import { allatok } from "../../data/Allatok";
